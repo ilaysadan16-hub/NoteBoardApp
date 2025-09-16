@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/menu_share" android:title="שתף פתק"/>
+    <item android:id="@+id/menu_copy" android:title="העתק תוכן פתק"/>
+    <item android:id="@+id/menu_custom" android:title="אפשרות נוספת"/>
+</menu>
